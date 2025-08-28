@@ -1,0 +1,53 @@
+[
+  {
+    "consultation": {
+      "id": "CONS-2024-001",
+      "patient_id": "PAT-12345",
+      "doctor_id": "DOC-67890",
+      "datetime": "2024-08-27T10:30:00Z",
+      "duration": 10,
+      "type": "first_visit",
+      "status": "completed"
+    },
+    
+    "patient": {
+      "id": "PAT-12345",
+      "age": 29,
+      "gender": "male",
+      "occupation": "Software Developer"
+    },
+    
+    "clinical_data": {
+      "chief_complaint": "Low mood, fatigue, loss of interest",
+      "symptoms": [
+        {
+          "name": "fatigue",
+          "duration": "2-3 months",
+          "severity": "moderate"
+        }
+      ],
+      "mood_changes": true,
+      "sleep_issues": true,
+      "suicidal_ideation": true,
+      "risk_level": "low"
+    },
+    
+    "treatment_plan": {
+      "diagnosis": "Major Depressive Episode",
+      "medications": [],
+      "referrals": [
+        {
+          "specialty": "Mental Health Therapy",
+          "urgency": "routine",
+          "status": "pending"
+        }
+      ],
+      "safety_plan": {
+        "created": true,
+        "crisis_contacts": ["Emergency: 911", "Crisis: 988"],
+        "coping_strategies": ["Daily walks", "Contact sister"]
+      },
+      "next_appointment": "2024-09-10T10:30:00Z"
+    }
+  }
+]
